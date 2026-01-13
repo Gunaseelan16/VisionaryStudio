@@ -1,0 +1,5 @@
+{
+  "name": "Visionary Studio",
+  "description": "A high-performance image generation suite powered by Hugging Face Inference. Create stunning visuals from text with a production-ready interface.",
+  "requestFramePermissions": []
+}
